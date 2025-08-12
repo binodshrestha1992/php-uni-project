@@ -1,0 +1,165 @@
+*{
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding:0;
+}
+
+/* navbar */
+nav{
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul{
+    list-style: none;
+    
+}
+nav ul li{
+    display: inline;
+    margin-right: 20px;
+}
+nav ul li a{
+    color:white;
+    text-decoration: none;
+}
+
+.brand h1{
+    margin: 0;
+    font-size: 24px;
+}
+.brand h1 a{
+    color: white;
+    text-decoration: none;
+}
+/*end navbar */
+
+.btn{
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+main{
+    padding: 20px;
+}
+
+.container{
+    margin: 0 auto;
+}
+
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+.album{
+    margin: 20px 0;
+}
+.album ul{
+    list-style: none;
+    padding: 0;
+}
+.album ul li{
+    margin: 10px 0;
+}
+.album ul li a{
+    text-decoration: none;
+    color: #333;
+}
+.album ul li a:hover{
+    text-decoration: underline;
+}
+.album h1{
+    font-size: 24px;
+    margin-bottom: 10px;
+}               
+.album p{
+    font-size: 16px;
+    color: #666;
+}
+.albums{
+    display: flex;
+    flex-wrap: wrap;
+}
+.album{
+    flex: 1 1 calc(33.333% - 20px);
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.album-search{
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);      
+    text-align: center;
+
+}
+.album-search h1{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.album-search p{
+    font-size: 16px;
+    color: #666;
+}
+.album-search form{
+    display: flex;
+    gap: 10px;
+}
+.album-search input[type="text"]{
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;}
+
+
+
+/* login.php */
+.login-form{
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.login-form h1{
+    text-align: center;
+    margin-bottom: 20px;
+}       
+form-group{
+    margin-bottom: 15px;
+}
+.form-group label{
+    display: block;
+    margin-bottom: 5px;
+}
+.form-control{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.text-center{
+    text-align: center;
+}
+.mb-1{
+    margin-bottom: 10px;
+}
+.mt-1{
+    margin-top: 10px;
+}
